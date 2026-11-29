@@ -1,0 +1,11 @@
+{
+  "type": "crystalvoid:crystalvoid",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "crystalvoid:crystalvoid",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "crystalvoid:void_forest"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "crystalvoid:block/void_log_top",
+    "side": "crystalvoid:block/void_log"
+  }
+}

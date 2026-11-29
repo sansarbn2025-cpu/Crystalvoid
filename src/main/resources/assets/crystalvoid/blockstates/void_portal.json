@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "crystalvoid:block/void_portal_x"
+    },
+    "axis=z": {
+      "model": "crystalvoid:block/void_portal_z"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "crystalvoid:block/void_log"
+    },
+    "axis=z": {
+      "model": "crystalvoid:block/void_log_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "crystalvoid:block/void_log_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

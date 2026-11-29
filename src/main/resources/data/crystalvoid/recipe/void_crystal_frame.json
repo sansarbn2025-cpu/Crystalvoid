@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CS",
+    "SC"
+  ],
+  "key": {
+    "C": "crystalvoid:void_crystal",
+    "S": "crystalvoid:void_stone"
+  },
+  "result": {
+    "id": "crystalvoid:void_crystal_frame",
+    "count": 4
+  }
+}

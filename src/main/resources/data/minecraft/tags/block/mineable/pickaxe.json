@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "crystalvoid:void_stone",
+    "crystalvoid:void_crystal_ore",
+    "crystalvoid:void_crystal_frame"
+  ]
+}

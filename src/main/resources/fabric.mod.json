@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalvoid",
+  "version": "${version}",
+  "name": "Crystalvoid",
+  "description": "A new purple-blue dimension: Void Crystal Ore, Void Trees, Purple Silverfish and a buildable portal.",
+  "authors": [
+    "Crystalvoid"
+  ],
+  "license": "MIT",
+  "icon": "assets/crystalvoid/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.crystalvoid.Crystalvoid"
+    ],
+    "client": [
+      "dev.crystalvoid.client.CrystalvoidClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

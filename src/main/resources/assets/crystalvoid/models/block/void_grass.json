@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "crystalvoid:block/void_grass_top",
+    "side": "crystalvoid:block/void_grass_side",
+    "bottom": "crystalvoid:block/void_soil"
+  }
+}
